@@ -1,23 +1,87 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
-    <title>Home</title>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PressPlay Gear Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
   </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
-    </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
+  <body class="bg-zinc-50 text-zinc-800 font-sans">
+
+    <!-- Navbar -->
+    <header class="bg-white shadow sticky top-0 z-10">
+      <div class="max-w-screen-xl mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-blue-600">PressPlay</h1>
+        <nav class="space-x-6">
+          <a href="#" class="hover:text-blue-600 font-medium">Produk</a>
+          <a href="#" class="hover:text-blue-600 font-medium">Tentang</a>
+          <a href="#" class="hover:text-blue-600 font-medium">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-100 via-white to-white py-20">
+      <div class="max-w-screen-xl mx-auto px-6 text-center">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">Gear PC Premium untuk Gamer & Creator</h2>
+        <p class="text-lg text-gray-700 max-w-2xl mx-auto">Dapatkan keyboard mechanical, mouse responsif, dan aksesori dengan desain presisi dan build terbaik.</p>
+      </div>
+    </section>
+
+    <!-- Produk Utama - Golden Ratio Layout -->
+    <section class="py-16">
+      <div class="max-w-screen-xl mx-auto px-6 flex flex-col lg:flex-row gap-10">
+
+        <!-- Konten utama (61.8%) -->
+        <div class="lg:w-[61.8%] space-y-8">
+          <!-- Produk Card -->
+          <div class="bg-white shadow-md rounded-lg p-6 flex flex-col md:flex-row items-center gap-6">
+            <img src="https://via.placeholder.com/300x200" alt="Keyboard" class="w-full md:w-60 rounded" />
+            <div>
+              <h3 class="text-2xl font-semibold">Mechanical Keyboard X100</h3>
+              <p class="text-gray-600 my-2">Feel clicky terbaik, build aluminium, dan RGB full custom.</p>
+              <p class="text-blue-600 font-bold text-xl">Rp 1.250.000</p>
+              <button class="mt-4 px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">Beli Sekarang</button>
+            </div>
+          </div>
+
+          <!-- Produk Card -->
+          <div class="bg-white shadow-md rounded-lg p-6 flex flex-col md:flex-row items-center gap-6">
+            <img src="https://via.placeholder.com/300x200" alt="Mouse" class="w-full md:w-60 rounded" />
+            <div>
+              <h3 class="text-2xl font-semibold">Mouse Ultralight M80</h3>
+              <p class="text-gray-600 my-2">Sensor presisi, ringan hanya 58gr, cocok untuk game kompetitif.</p>
+              <p class="text-blue-600 font-bold text-xl">Rp 650.000</p>
+              <button class="mt-4 px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar (38.2%) -->
+        <aside class="lg:w-[38.2%] bg-white p-6 shadow rounded-lg">
+          <h4 class="text-xl font-semibold mb-4">Kategori Produk</h4>
+          <ul class="space-y-3 text-gray-700">
+            <li><a href="#" class="hover:text-blue-600">Keyboard</a></li>
+            <li><a href="#" class="hover:text-blue-600">Mouse</a></li>
+            <li><a href="#" class="hover:text-blue-600">Keycaps</a></li>
+            <li><a href="#" class="hover:text-blue-600">Aksesori</a></li>
+          </ul>
+
+          <div class="mt-8">
+            <h5 class="text-lg font-semibold mb-2">Promo Bulan Ini</h5>
+            <p class="text-sm text-gray-600">Diskon hingga 20% untuk pembelian combo keyboard + mouse!</p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-6 mt-16">
+      <div class="max-w-screen-xl mx-auto px-6 text-center text-gray-600 text-sm">
+        © 2025 PressPlay Gear. Dibuat dengan ❤️ untuk gamers Indonesia.
+      </div>
+    </footer>
+
   </body>
 </html>
